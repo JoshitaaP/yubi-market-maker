@@ -1,0 +1,6 @@
+[project]
+name = "yubi-market-maker"
+version = "1.0.0"
+description = "A deterministic, risk-aware market-making simulation"
+requires-python = "==3.12.*"
+dependencies = []
